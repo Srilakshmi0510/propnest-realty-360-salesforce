@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payment_Milestone__c</fullName>
+    <label>Payment Milestone</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Booking Advance</fullName>
+                <default>false</default>
+                <label>Booking Advance</label>
+            </value>
+            <value>
+                <fullName>Agreement Payment</fullName>
+                <default>false</default>
+                <label>Agreement Payment</label>
+            </value>
+            <value>
+                <fullName>Construction Milestone</fullName>
+                <default>false</default>
+                <label>Construction Milestone</label>
+            </value>
+            <value>
+                <fullName>Final Payment</fullName>
+                <default>false</default>
+                <label>Final Payment</label>
+            </value>
+            <value>
+                <fullName>Possession Payment</fullName>
+                <default>false</default>
+                <label>Possession Payment</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
