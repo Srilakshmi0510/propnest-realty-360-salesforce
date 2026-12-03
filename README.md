@@ -27,5 +27,3 @@ PropNest Realty 360 is a Salesforce Sales Cloud project designed to manage real 
 ## Project Status
 Currently under development. Features and documentation will be updated as the project progresses.
 
-## Author
-Srilakshmi
