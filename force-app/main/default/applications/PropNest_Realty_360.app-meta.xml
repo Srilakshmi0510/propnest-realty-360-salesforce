@@ -10,7 +10,7 @@
     <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
     <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
     <isOmniPinnedViewEnabled>true</isOmniPinnedViewEnabled>
-    <label>PropNest Realty 360</label>
+    <label>PropNest Sales</label>
     <navType>Standard</navType>
     <tabs>standard-WorkbenchHome</tabs>
     <tabs>standard-Lead</tabs>
@@ -27,6 +27,8 @@
     <tabs>standard-Dashboard</tabs>
     <tabs>Site_Visit__c</tabs>
     <tabs>Payment_Milestone__c</tabs>
+    <tabs>standard-Quote</tabs>
+    <tabs>standard-Forecasting3</tabs>
     <uiType>Lightning</uiType>
     <utilityBar>PropNest_Realty_360_UtilityBar</utilityBar>
 </CustomApplication>
