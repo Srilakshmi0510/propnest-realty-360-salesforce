@@ -30,6 +30,11 @@
                 <default>false</default>
                 <label>Rescheduled</label>
             </value>
+            <value>
+                <fullName>No-show</fullName>
+                <default>false</default>
+                <label>No-show</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>
