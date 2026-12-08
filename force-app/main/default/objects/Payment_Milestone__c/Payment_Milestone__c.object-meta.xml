@@ -155,7 +155,7 @@
     <externalSharingModel>Private</externalSharingModel>
     <label>Payment Milestone</label>
     <nameField>
-        <displayFormat>PM-{0000}</displayFormat>
+        <displayFormat>PM-{00000}</displayFormat>
         <label>Payment Milestone Name</label>
         <trackHistory>false</trackHistory>
         <type>AutoNumber</type>

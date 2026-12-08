@@ -155,7 +155,7 @@
     <externalSharingModel>Private</externalSharingModel>
     <label>Site Visit</label>
     <nameField>
-        <displayFormat>SV-{0000}</displayFormat>
+        <displayFormat>SV-{00000}</displayFormat>
         <label>Site Visit Name</label>
         <trackHistory>false</trackHistory>
         <type>AutoNumber</type>
